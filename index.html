@@ -1,0 +1,478 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetRive â€” Web & Software Studio, Cape Town</title>
+  <meta name="description" content="NetRive is a premium web and software development studio based in Cape Town, South Africa. We build exceptional digital experiences for brands that refuse to go unnoticed." />
+  <meta property="og:title" content="NetRive â€” Web & Software Studio" />
+  <meta property="og:description" content="Premium digital experiences. Built in Cape Town, deployed globally." />
+  <meta property="og:url" content="https://netrive.com" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor" aria-hidden="true">
+    <div class="c-dot"></div>
+    <div class="c-ring"></div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-bar" aria-hidden="true"><div id="scroll-fill"></div></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-left">
+      <a href="#capabilities" class="nav-link">Work</a>
+      <a href="#process" class="nav-link">Process</a>
+    </div>
+
+    <a href="#" class="nav-logo" aria-label="NetRive Home">NETRIVE</a>
+
+    <div class="nav-right">
+      <a href="#studio" class="nav-link">Studio</a>
+      <a href="#contact" class="nav-cta">Start a Project</a>
+    </div>
+
+    <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+    <div class="nav-mobile-inner">
+      <a href="#capabilities" class="nav-mobile-link">Work</a>
+      <a href="#process" class="nav-mobile-link">Process</a>
+      <a href="#studio" class="nav-mobile-link">Studio</a>
+      <a href="#contact" class="nav-mobile-link">Contact</a>
+      <a href="#contact" class="btn-primary mt-8">Start a Project</a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="hero">
+    <!-- Video / Fallback Background -->
+    <div class="hero-bg" aria-hidden="true">
+      <video
+        id="hero-video"
+        autoplay muted loop playsinline
+        poster="./assets/img/hero-poster.png"
+        aria-hidden="true">
+        <source src="./assets/media/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-fallback"></div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Grain texture -->
+    <div class="hero-grain" aria-hidden="true"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-reveal="fade">
+        <span class="dot-pulse" aria-hidden="true"></span>
+        Cape Town â€” Web &amp; Software Studio
+      </p>
+      <h1 class="hero-headline" aria-label="We craft the digital edge.">
+        <span class="h-line">We craft</span>
+        <span class="h-line italic">the digital edge.</span>
+      </h1>
+      <p class="hero-sub" data-reveal="fade">
+        Premium digital experiences for brands<br class="br-desk" />
+        that refuse to go unnoticed.
+      </p>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MARQUEE STRIP
+  ============================================================ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Custom Websites</span><span class="sep">Â·</span>
+      <span>Web Applications</span><span class="sep">Â·</span>
+      <span>UI / UX Design</span><span class="sep">Â·</span>
+      <span>E-Commerce</span><span class="sep">Â·</span>
+      <span>Brand Systems</span><span class="sep">Â·</span>
+      <span>Software Development</span><span class="sep">Â·</span>
+      <span>Cape Town</span><span class="sep">Â·</span>
+      <span>Custom Websites</span><span class="sep">Â·</span>
+      <span>Web Applications</span><span class="sep">Â·</span>
+      <span>UI / UX Design</span><span class="sep">Â·</span>
+      <span>E-Commerce</span><span class="sep">Â·</span>
+      <span>Brand Systems</span><span class="sep">Â·</span>
+      <span>Software Development</span><span class="sep">Â·</span>
+      <span>Cape Town</span><span class="sep">Â·</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ETHOS â€” cream editorial section
+  ============================================================ -->
+  <section id="ethos" class="cream">
+    <!-- Scattered images (parallax on scroll) -->
+    <div class="ethos-images" aria-hidden="true">
+      <figure class="e-img ei-1" data-speed="0.18">
+        <img src="./assets/img/ethos-1.png" alt="Designer sketching website wireframes and mobile app layouts in a notebook" loading="lazy" />
+      </figure>
+      <figure class="e-img ei-2" data-speed="-0.14">
+        <img src="./assets/img/ethos-2.png" alt="Designer working on UI wireframes in a dark design application on a laptop" loading="lazy" />
+      </figure>
+      <figure class="e-img ei-3" data-speed="0.1">
+        <img src="./assets/img/ethos-3.png" alt="Close-up of a green fern leaf with morning dew droplets" loading="lazy" />
+      </figure>
+      <figure class="e-img ei-4" data-speed="-0.2">
+        <img src="./assets/img/ethos-4.png" alt="Misty morning view of Table Mountain over Cape Town rooftops" loading="lazy" />
+      </figure>
+    </div>
+
+    <!-- Central body text -->
+    <div class="ethos-body">
+      <span class="section-label" aria-label="Section: Philosophy">Philosophy</span>
+      <blockquote class="ethos-quote" id="ethos-quote">
+        The purpose here is precision.<br />
+        We build for longevity â€”<br />
+        not <em>refreshed for effect.</em>
+      </blockquote>
+      <p class="ethos-attr">â€” NetRive Studio, Cape Town</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CAPABILITIES â€” dark, glass cards
+  ============================================================ -->
+  <section id="capabilities">
+    <div class="cap-intro">
+      <span class="section-label light">What we do</span>
+      <h2 class="section-title split-title">
+        Built for<br /><em>outcome.</em>
+      </h2>
+      <p class="cap-intro-sub">Every engagement starts with a simple question: what result do you actually need? Then we build the exact thing that gets you there.</p>
+    </div>
+
+    <div class="cap-grid">
+      <article class="cap-card" data-reveal>
+        <span class="cap-num" aria-hidden="true">01</span>
+        <div class="cap-body">
+          <h3>Custom Websites</h3>
+          <p>Bespoke digital experiences built from scratch. No templates. Every pixel deliberate, every interaction considered.</p>
+        </div>
+        <span class="cap-arrow" aria-hidden="true">â†’</span>
+      </article>
+
+      <article class="cap-card" data-reveal>
+        <span class="cap-num" aria-hidden="true">02</span>
+        <div class="cap-body">
+          <h3>Web Applications</h3>
+          <p>Complex platforms, dashboards, and tools built to handle real business logic and scale with your growth.</p>
+        </div>
+        <span class="cap-arrow" aria-hidden="true">â†’</span>
+      </article>
+
+      <article class="cap-card" data-reveal>
+        <span class="cap-num" aria-hidden="true">03</span>
+        <div class="cap-body">
+          <h3>E-Commerce</h3>
+          <p>Online stores that convert. Beautiful on the surface, engineered for performance â€” and built to handle volume.</p>
+        </div>
+        <span class="cap-arrow" aria-hidden="true">â†’</span>
+      </article>
+
+      <article class="cap-card" data-reveal>
+        <span class="cap-num" aria-hidden="true">04</span>
+        <div class="cap-body">
+          <h3>Brand &amp; UI Systems</h3>
+          <p>Design languages built for consistency at scale â€” from tokens and type to living component libraries.</p>
+        </div>
+        <span class="cap-arrow" aria-hidden="true">â†’</span>
+      </article>
+
+      <article class="cap-card" data-reveal>
+        <span class="cap-num" aria-hidden="true">05</span>
+        <div class="cap-body">
+          <h3>Software Development</h3>
+          <p>APIs, automations, and backend systems that power the products you imagine. Robust, documented, maintainable.</p>
+        </div>
+        <span class="cap-arrow" aria-hidden="true">â†’</span>
+      </article>
+
+      <article class="cap-card" data-reveal>
+        <span class="cap-num" aria-hidden="true">06</span>
+        <div class="cap-body">
+          <h3>Ongoing Partnership</h3>
+          <p>We don't disappear at launch. Retainer teams, support plans, and long-term partnerships for ambitious clients.</p>
+        </div>
+        <span class="cap-arrow" aria-hidden="true">â†’</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WORK â€” cream editorial collage
+  ============================================================ -->
+  <section id="work" class="cream">
+    <div class="work-header">
+      <span class="section-label">Selected Work</span>
+      <h2 class="work-headline">Focused on<br /><em>craft.</em></h2>
+    </div>
+
+    <div class="work-collage">
+      <div class="work-col work-col-left">
+        <figure class="work-img wi-1" data-reveal>
+          <img src="./assets/img/work-1.png" alt="Fintech mobile app showing portfolio overview with balance charts and transaction activity" loading="lazy" />
+          <figcaption>
+            <span class="wi-tag">Fintech</span>
+            <span class="wi-name">Meridian Pay</span>
+          </figcaption>
+        </figure>
+        <figure class="work-img wi-3" data-reveal>
+          <img src="./assets/img/work-3.png" alt="Editorial website displayed on a laptop in a bright, plant-filled workspace" loading="lazy" />
+          <figcaption>
+            <span class="wi-tag">Editorial</span>
+            <span class="wi-name">Cape Currents</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="work-col work-col-center">
+        <p class="work-statement">We build with the discipline<br />of a studio and the urgency<br />of a startup.</p>
+        <a href="#contact" class="work-cta">Begin a project â†’</a>
+      </div>
+
+      <div class="work-col work-col-right">
+        <figure class="work-img wi-2" data-reveal>
+          <img src="./assets/img/work-2.png" alt="Premium stationery brand identity suite with green linen notebooks, cards, and envelopes" loading="lazy" />
+          <figcaption>
+            <span class="wi-tag">Branding</span>
+            <span class="wi-name">Soko Studio</span>
+          </figcaption>
+        </figure>
+        <figure class="work-img wi-4" data-reveal>
+          <img src="./assets/img/work-4.png" alt="E-commerce storefront on a tablet showing curated products including ceramics and accessories" loading="lazy" />
+          <figcaption>
+            <span class="wi-tag">E-Commerce</span>
+            <span class="wi-name">Vessel &amp; Co.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROCESS â€” dark, editorial numbered
+  ============================================================ -->
+  <section id="process">
+    <div class="proc-header">
+      <span class="section-label light">How we work</span>
+      <h2 class="section-title split-title">The process.</h2>
+    </div>
+
+    <div class="proc-steps">
+      <div class="proc-step" data-reveal>
+        <div class="proc-left">
+          <span class="proc-num" aria-hidden="true">01</span>
+          <div class="proc-rule" aria-hidden="true"></div>
+        </div>
+        <div class="proc-right">
+          <h3>Discover</h3>
+          <p>We start with your goals, your audience, and the outcomes that actually matter. Deep listening before a pixel is drawn.</p>
+        </div>
+      </div>
+
+      <div class="proc-step" data-reveal>
+        <div class="proc-left">
+          <span class="proc-num" aria-hidden="true">02</span>
+          <div class="proc-rule" aria-hidden="true"></div>
+        </div>
+        <div class="proc-right">
+          <h3>Design</h3>
+          <p>Strategy becomes form. Art direction, wireframes, and interactive prototypes that you can feel before anything is built.</p>
+        </div>
+      </div>
+
+      <div class="proc-step" data-reveal>
+        <div class="proc-left">
+          <span class="proc-num" aria-hidden="true">03</span>
+          <div class="proc-rule" aria-hidden="true"></div>
+        </div>
+        <div class="proc-right">
+          <h3>Build</h3>
+          <p>Clean code, obsessive quality control, and performance baked in from day one. Built to last, not just to launch.</p>
+        </div>
+      </div>
+
+      <div class="proc-step" data-reveal>
+        <div class="proc-left">
+          <span class="proc-num" aria-hidden="true">04</span>
+        </div>
+        <div class="proc-right">
+          <h3>Launch &amp; Grow</h3>
+          <p>We don't throw keys over the fence. Careful deployment, thorough handoff, and ongoing support for clients who want a real partner.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STUDIO â€” dark, stats + image
+  ============================================================ -->
+  <section id="studio">
+    <div class="studio-inner">
+      <div class="studio-text">
+        <span class="section-label light">The studio</span>
+        <h2 class="section-title split-title">
+          Cape Town built,<br /><em>globally</em><br />deployed.
+        </h2>
+        <p class="studio-body">We're a tight-knit team of designers, engineers, and strategists operating out of Cape Town â€” working with clients across Africa, Europe, and beyond. Small enough to care. Skilled enough to compete with anyone.</p>
+        <figure class="studio-img-wrap">
+          <img src="./assets/img/studio.png" alt="NetRive team collaborating around a wooden table in a sunlit Cape Town studio with plants and brick walls" loading="lazy" class="studio-img" />
+        </figure>
+      </div>
+
+      <div class="studio-stats">
+        <div class="stat-item" data-reveal>
+          <div class="stat-top">
+            <span class="stat-num" data-count="120">0</span><span class="stat-suf">+</span>
+          </div>
+          <span class="stat-label">Projects delivered</span>
+        </div>
+        <div class="stat-item" data-reveal>
+          <div class="stat-top">
+            <span class="stat-num" data-count="98">0</span><span class="stat-suf">%</span>
+          </div>
+          <span class="stat-label">Client satisfaction</span>
+        </div>
+        <div class="stat-item" data-reveal>
+          <div class="stat-top">
+            <span class="stat-num" data-count="12">0</span><span class="stat-suf">+</span>
+          </div>
+          <span class="stat-label">Industries served</span>
+        </div>
+        <div class="stat-item" data-reveal>
+          <div class="stat-top">
+            <span class="stat-num" data-count="3">0</span><span class="stat-suf"> yrs</span>
+          </div>
+          <span class="stat-label">Of excellence</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT â€” dark, glass form
+  ============================================================ -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <span class="section-label light">Get in touch</span>
+        <h2 class="contact-heading split-title">
+          Ready to build<br /><em>something real?</em>
+        </h2>
+        <p class="contact-sub">Tell us about your project. We respond within 24 hours with a clear plan and honest pricing â€” no jargon, no pressure.</p>
+        <div class="contact-details">
+          <a href="mailto:hello@netrive.com" class="contact-email">hello@netrive.com</a>
+          <span class="contact-loc">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M7 1.5C5.07 1.5 3.5 3.07 3.5 5c0 2.625 3.5 7 3.5 7s3.5-4.375 3.5-7c0-1.93-1.57-3.5-3.5-3.5zM7 6.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z" fill="currentColor"/>
+            </svg>
+            Cape Town, South Africa
+          </span>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="f-name">Name</label>
+            <input id="f-name" type="text" name="name" placeholder="Your name" required autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <label for="f-email">Email</label>
+            <input id="f-email" type="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="f-company">Company / Website</label>
+          <input id="f-company" type="text" name="business_name" placeholder="Optional" autocomplete="organization" />
+        </div>
+        <div class="form-field">
+          <label for="f-service">What do you need?</label>
+          <select id="f-service" name="service_type">
+            <option value="">Select a service...</option>
+            <option value="custom">Custom Website</option>
+            <option value="webapp">Web Application</option>
+            <option value="ecommerce">E-Commerce</option>
+            <option value="brand">Brand &amp; UI System</option>
+            <option value="software">Software Development</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="f-msg">Tell us about your project</label>
+          <textarea id="f-msg" name="description" rows="5" placeholder="The more context, the better our first reply..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="form-submit">
+          <span class="btn-label">Send Message</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div id="form-msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="f-logo">NETRIVE</p>
+        <p class="f-tag">Web &amp; Software Studio<br />Cape Town, South Africa</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <a href="#capabilities">Services</a>
+          <a href="#process">Process</a>
+          <a href="#studio">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+          <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+          <a href="mailto:hello@netrive.com">hello@netrive.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Â© 2026 NetRive. All rights reserved.</span>
+      <span>netrive.com</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
+
